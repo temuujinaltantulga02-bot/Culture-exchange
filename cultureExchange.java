@@ -61,11 +61,15 @@ public class cultureExchange {
 
         IO.println("Welcome to the Culture Translator tool.");
         while (true) {
-            String input = IO.readln("What issue are you facing? (type quit to exit)\n");
+            String input = IO.readln("What issue are you facing? (type help for a guide, quit to exit)\n");
             if (input == null || input.equals("quit")) {
                 break;
             }
-            IO.println(magicTime(input, keyWordFiles, responses) + "\n");
+            if (input.equals("help")) {
+                IO.println(helpText(keyWordFiles, responses) + "\n");
+            } else {
+                IO.println(magicTime(input, keyWordFiles, responses) + "\n");
+            }
         }
         IO.println("Goodbye.");
     }
@@ -130,5 +134,11 @@ public class cultureExchange {
             }
         }
         return null;
+    }
+    String helpText(String[][] keyWordFiles, String[] responses) {
+        return "HOW TO ASK\n"
+            + "Write one sentence with an action, a place or event, and an issue.\n"
+            + "Example: I will attend a house warming, what gift should I bring?\n"
+            + "ISSUES I HAVE ADVICE FOR gift";
     }
 }
