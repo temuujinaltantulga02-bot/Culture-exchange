@@ -138,7 +138,7 @@ public class cultureExchange {
     String helpText(String[][] keyWordFiles, String[] responses) {
         return "HOW TO ASK\n"
             + "Write one sentence with an action, a place or event, and an issue.\n"
-            + "Example: I will attend a house warming, what gift should I bring?\n\n"
-            + "ISSUES I HAVE ADVICE FOR\n  gift";
+            + "Example: I will attend a house warming, what gift should I bring?\n"
+            + "ISSUES I HAVE ADVICE FOR gift";
     }
 }
