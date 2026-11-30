@@ -58,15 +58,3 @@ guide
 escort
 present
 display
-show
-hide
-remove
-replace
-exchange
-return
-keep
-send
-deliver
-bring
-carry
-fetch
