@@ -1,0 +1,53 @@
+Culture Exchange/Translator
+
+A Java code forward program and tool that gives culturally appropriate answers to everyday awkward moments that create awful glares from surrounding 
+people, whenever a Mongolian does a taboo within American culture and vice versa.  
+
+Overarching Problem
+
+Students from smaller regions with distinct cultures have to adjust to American norms that most people here learned in childhood, so breaking one 
+unknowingly can leave a bad impression. In Mongolia, for example, stepping on someone's foot can be read as a threat, so the usual way to make up for 
+it is a handshake. That gesture isn't common in the States, and I've held out my hand and gotten nothing but air. Culture Translator lets a user 
+describe their situation in simple words and get an appropriate answer, written by someone who understands the culture.
+
+Functions
+
+1. The program will greet the user and ask for them to describe their issue.
+2. After entering their issue, the program will create threads that will scan the sentence for 3 certain key words.
+    - The action(a text file that has possible action words)
+    - The environment(a text file that has possible environment words)
+    - The issue(a text file that has possible issue words)
+3. Once each thread is done with its job and all of them return true then the program will pull the predetermined answer from a combination of environment
+and issue(the action can be looked over as it doesn't change much of the answer and complicates the code).
+4. If all three do not return true or the combination doesn't match any within the predetermined answers. Then the program should return an error and ask
+5. the user to "rephrase" the issue.
+
+Tech Stack
+
+* Language: Java
+* Library: Java standard library
+* Storage: Plain text files
+
+Example Run
+
+Program:
+  - Welcome to the Culture Translator.
+  - What issue are you facing? (type quit to kill the code)
+
+User:
+  - I am American attending a house warming event by a mongolian, what gifts should I bring?
+
+Program:
+  - You should consider bringing meat, candy, or yogurt. These items are common place as gifts in Mongolia.
+  - What issue are you facing? (type quit to kill the code
+
+User:
+  - quit
+
+Program:
+  - Goodbye. (program is killed)
+
+Roadmap
+
+  - Greetings and starting the loop
+  - Gathering the data for the key words text files
