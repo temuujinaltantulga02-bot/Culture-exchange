@@ -50,3 +50,6 @@ language
 formality
 informality
 silence
+greeting
+apologize
+eat
