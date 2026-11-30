@@ -1,4 +1,4 @@
-//
+/
 //The culture exchange tool is meant to find an action, environment, and issue within the users input. Then print out advice for the issue.
 //My general approach with the code is to incorporate the coding I learned from CS180. As not only will it be more familiar with my current stage of coding, it allows
 //for me to practice my coding for future projects. Obviously with text files, the class BufferedReader will be needed so that is where import java.io.* is brought in.
@@ -61,15 +61,11 @@ public class cultureExchange {
 
         IO.println("Welcome to the Culture Translator tool.");
         while (true) {
-            String input = IO.readln("What issue are you facing? (type help for a guide, quit to exit)\n");
+            String input = IO.readln("What issue are you facing? (type quit to exit)\n");
             if (input == null || input.equals("quit")) {
                 break;
             }
-            if (input.equals("help")) {
-                IO.println(helpText(keyWordFiles, responses) + "\n");
-            } else {
-                IO.println(magicTime(input, keyWordFiles, responses) + "\n");
-            }
+            IO.println(magicTime(input, keyWordFiles, responses) + "\n");
         }
         IO.println("Goodbye.");
     }
@@ -134,11 +130,5 @@ public class cultureExchange {
             }
         }
         return null;
-    }
-    String helpText() {
-        return "HOW TO ASK\n"
-            + "Write one sentence with an action, a place or event, and an issue.\n"
-            + "Example: I will attend a house warming, what gift should I bring?\n\n"
-            + "ISSUES I HAVE ADVICE FOR\n  gift";
     }
 }
