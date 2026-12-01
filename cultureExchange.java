@@ -1,14 +1,10 @@
-/
+//
 //The culture exchange tool is meant to find an action, environment, and issue within the users input. Then print out advice for the issue.
 //My general approach with the code is to incorporate the coding I learned from CS180. As not only will it be more familiar with my current stage of coding, it allows
 //for me to practice my coding for future projects. Obviously with text files, the class BufferedReader will be needed so that is where import java.io.* is brought in.
 //I know that I am meant to use a loop so that the user can ask for multiple responses. Then if statements to test for cases.
 //
 import java.io.*;
-
-import java.io.BufferedReader;
-
-import java.io.IOException;
 
 public class cultureExchange {
 
