@@ -29,35 +29,45 @@ and issue(the action can be looked over as it doesn't change much of the answer 
 ## Tech Stack
 
 * Language: Java
-* Library: Java standard library
+* Library: Java standard library('java.io')
 * Storage: Plain text files
 
 ## Setup
  
 1. Install java and verify it with "java -version".
 2. Clone the repo and enter the folder.
-3. If you want to successfully run the program, run it within the folder as the code pulls from text files.
+       git clone https://github.com/temuujinaltantulga02-bot/Culture-exchange.git
+4. If you want to successfully run the program, run it within the folder as the code pulls from text files.
 
 ## Example Run
 
 Program:
-  - Welcome to the Culture Translator.
-  - What issue are you facing? (type quit to kill the code)
+  > Welcome to the Culture Translator.
+  > What issue are you facing? (type quit to kill the code)
 
 User:
-  - I am American attending a house warming event by a mongolian, what gifts should I bring?
+  > I am American attending a house warming event by a mongolian, what gifts should I bring?
 
 Program:
-  - You should consider bringing meat, candy, or yogurt. These items are common place as gifts in Mongolia.
-  - What issue are you facing? (type quit to kill the code
+  > You should consider bringing meat, candy, or yogurt. These items are common place as gifts in Mongolia.
+  > What issue are you facing? (type quit to kill the code)
 
 User:
-  - quit
+  > quit
 
 Program:
   - Goodbye. (program is killed)
 
 ## Roadmap
+ 
+- [x] Greeting and the input loop
+- [x] Gather the keyword text files (actions, environments, issues)
+- [x] Write the Mongolia-specific responses
+- [x] Tell the user exactly which part of their sentence failed
+- [x] Schedule feature: `help` guide for phrasing and available issues
+- [x] Add more issues and responses
+- [x] Add American-to-Mongolian advice
 
-  - Greetings and starting the loop
-  - Gathering the data for the key words text files
+## Demo
+
+Video walkthrough: 
