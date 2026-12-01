@@ -22,7 +22,7 @@ public class cultureExchange {
                 line = br.readLine();
             }
         } catch (IOException e) {
-        //These catches are empty because the program is meant to be ran within the folder so there should never be a situation where an error of file reading happens.
+            return 0;
         }
         return x;
     }
@@ -41,7 +41,7 @@ public class cultureExchange {
                 line = br.readLine();
             }
         } catch (IOException e) {
-
+            return 0;
         }
         return lines;
     }
