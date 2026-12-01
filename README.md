@@ -56,7 +56,10 @@ User:
   > quit
 
 Program:
-  - Goodbye. (program is killed)
+  > Goodbye. (program is killed)
+
+## Schedule Feature
+    Create a help feature to give a input sentence structure
 
 ## Roadmap
  
