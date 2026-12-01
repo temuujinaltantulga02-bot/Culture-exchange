@@ -119,7 +119,7 @@ public class cultureExchange {
         }
         String answer = search(issue, responses);
         if (answer == null) {
-            return "No advice written yet for " + issue + ". Contact temuujin.altantulga02@gmail.com for an update or other questions.";
+            return "No advice written yet for " + issue + ". Contact minatothefastestninja@gmail.com for an update or other questions.";
         }
         return answer;
     }
